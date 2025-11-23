@@ -1,0 +1,8 @@
+{
+  "/billing/page": "app/billing/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/editor/page": "app/editor/page.js",
+  "/page": "app/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/templates/page": "app/templates/page.js"
+}
